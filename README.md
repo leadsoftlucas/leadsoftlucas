@@ -60,7 +60,7 @@ Fundei e liderei a **[LeadSoft](https://leadsoft.inf.br)** (2018–2025), softwa
 
 | 🔢 | ⏱️ | ⚡ | 🧠 |
 |:---:|:---:|:---:|:---:|
-| **17**<br>pacotes .NET<br>open source | **208 mil+**<br>downloads<br>no NuGet | **1 sistema inteiro**<br>em 45 dias, com RavenDB<br>aprendido do zero | **1,8 min → 600 ms**<br>uma consulta remodelada<br>em RavenDB |
+| **18**<br>pacotes .NET<br>open source | **208 mil+**<br>downloads<br>no NuGet | **1 sistema inteiro**<br>em 45 dias, com RavenDB<br>aprendido do zero | **1,8 min → 600 ms**<br>uma consulta remodelada<br>em RavenDB |
 
 </div>
 
@@ -108,7 +108,7 @@ A maior parte do meu código aberto vive na organização da LeadSoft, a softwar
 | [**leadsoft-react-ui-kit**](https://github.com/LeadSoft-Solucoes-Web/leadsoft-react-ui-kit) | Componentes React em TypeScript (seletor de cores, animações e mais) |
 
 <details>
-<summary><b>📦 17 pacotes .NET open source (<code>LeadSoft.*</code>) · mais de 208 mil downloads</b></summary>
+<summary><b>📦 18 pacotes .NET open source (<code>LeadSoft.*</code>) · mais de 208 mil downloads</b></summary>
 
 <br>
 
@@ -118,7 +118,7 @@ Bibliotecas comuns, acesso a dados e adaptadores prontos para o dia a dia de que
 |---|---|
 | **Base** | `LeadSoft.Common.Library` · `LeadSoft.Common.GlobalDomain` · `LeadSoft.Common.DataAccess` |
 | **Brasil** | `LeadSoft.Adapter.BrasilAPI` · `LeadSoft.Adapter.ViaCep` · `LeadSoft.Adapter.IBGE` |
-| **Nuvem e identidade** | `LeadSoft.Adapter.Aws.S3` · `LeadSoft.Adapter.Aws.SecretsManager` · `LeadSoft.Adapter.Azure.EntraID` · `LeadSoft.Adapter.Google.Workspace` · `LeadSoft.Adapter.Google.ReCaptcha` |
+| **Nuvem e identidade** | `LeadSoft.Adapter.Aws.S3` · `LeadSoft.Adapter.Aws.SecretsManager` · `LeadSoft.Adapter.Azure.EntraID` · `LeadSoft.Adapter.Google.Workspace` · `LeadSoft.Adapter.Google.ReCaptcha` · `LeadSoft.Adapter.IpGeolocation` |
 | **RavenDB e e-mail** | `LeadSoft.Adapter.RavenDBIdentity` · `LeadSoft.Adapter.Email` |
 
 👉 [Ver todos no NuGet](https://www.nuget.org/profiles/lucastavares)
@@ -265,7 +265,7 @@ Not every gain below came from RavenDB: part of it is well-tuned SQL Server. Tha
 - [**lurta-clean-ravendb-api**](https://github.com/leadsoftlucas/lurta-clean-ravendb-api): a .NET 10 REST API as a Clean Architecture template on RavenDB
 - [**TDC São Paulo 2024 workshops**](https://github.com/LeadSoft-Solucoes-Web/leadsoft-tdcsp2024-ravendb-datamodel) (data modeling and getting started)
 - 🏢 [**LeadSoft organization**](https://github.com/LeadSoft-Solucoes-Web): most of my open source lives here, mainly .NET adapters for AWS, Azure, Google and Brazilian public APIs
-- 📦 **17 open-source .NET packages**, **200,000+ downloads**: [NuGet profile](https://www.nuget.org/profiles/lucastavares)
+- 📦 **18 open-source .NET packages**, **200,000+ downloads**: [NuGet profile](https://www.nuget.org/profiles/lucastavares)
 
 ### 🎤 Events, talks and videos
 
